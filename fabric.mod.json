@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "anythinggear",
+  "version": "${version}",
+  "name": "Anything Gear",
+  "description": "Zbroj a nastroje z hliny, pisku, stehrku, peri, dreva, sena, cukrove trtiny, redstonu, obsidianu, smaragdu, TNT, end krystalu, lavy a vody.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["cz.anythinggear.AnythingGear"],
+    "client": ["cz.anythinggear.AnythingGearClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
